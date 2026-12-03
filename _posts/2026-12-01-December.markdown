@@ -24,24 +24,25 @@ December week1
 
 ** 1. docu prep about defend    
 ** 2. app  
-** 3. int(if needed?)         
-
-** 4. plan, dyna2, jev(na3 11/24)           
-** 5. dna robustness revision(tcb)       
-
-** 6. prop originated 3 biomm eval Rebuttal(resubmit)      
-** 7. vmem(?)  
+** 3. int(if needed?), git enhance?           
 
 
-** 8. gssl review paper(?)      
+** 4. dna robustness revision(tcb, 10-Jan-2027)       
+
+** 5. prop originated 3 biomm eval resubmit(?)      
+** 6. vmem resubmit(?)  
+** 7. crm-from ks, jh resubmit(?)  
+
+** 8. gssl review paper(?)        
 
      
 
 
 * wait          
 
-** 1. arouasal, crm(ea)  
-** 2. new propose for HK group and others rebuttal (icl 11/17)        
+** 1. new propose for HK group and others rebuttal (icl 12/16)  
+** 2. plan, dyna2, jev(na3 12/17)           
+      
 
 
 
@@ -50,6 +51,7 @@ December week1
 * closing?  
 ** 1. dna aug ssl(nargb)     
 ** 2. derma bias(aa)    
+** 1. arouasal(ea)  
 
 
 
