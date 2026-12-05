@@ -1807,6 +1807,9 @@ failure-mode analysis.
 
 ### BibTeX
 
+
+{% raw %}
+
 ```
 
 @inproceedings{cinar-koras-etal-2026-configurable,
@@ -1833,10 +1836,12 @@ failure-mode analysis.
     doi = "10.18653/2026.emnlp-industry.50",
     pages = "827--839",
     ISBN = "979-8-89176-460-6",
-    abstract = "Patient contexts span hundreds of heterogeneous documents and thousands of structured data points, yet the document-level metadata that AI systems need for retrieval and triage is absent or incomplete. Standard retrieval-augmented generation fails on this data, mishandling temporal reasoning, cross-document dependencies, and missing metadata. We report on the deployment of ACIE (Agentic Clinical Information Extraction) at University Medicine Essen: an on-premise agentic RAG pipeline that reasons over complete patient contexts and grounds every answer in source passages for clinician verification. We quantify the metadata gap, trace the architectural decisions it shaped, and evaluate extraction alongside an independent retrospective lymphoma registry study, in which nuclear-medicine physicians verify every extracted value against its cited sources. Across 7,326 clinician judgments on this lymphoma-registry workflow, 96.5{%} of extractions were accepted, with per-type acceptance ranging from 80{%} to 99{%}."
+    abstract = "Patient contexts span hundreds of heterogeneous documents and thousands of structured data points, yet the document-level metadata that AI systems need for retrieval and triage is absent or incomplete. Standard retrieval-augmented generation fails on this data, mishandling temporal reasoning, cross-document dependencies, and missing metadata. We report on the deployment of ACIE (Agentic Clinical Information Extraction) at University Medicine Essen: an on-premise agentic RAG pipeline that reasons over complete patient contexts and grounds every answer in source passages for clinician verification. We quantify the metadata gap, trace the architectural decisions it shaped, and evaluate extraction alongside an independent retrospective lymphoma registry study, in which nuclear-medicine physicians verify every extracted value against its cited sources. Across 7,326 clinician judgments on this lymphoma-registry workflow, 96.5 percent of extractions were accepted, with per-type acceptance ranging from 80 percent to 99 percent."
 }
 
 ```
+
+{% endraw %}
 
 ### Chicago style
 
