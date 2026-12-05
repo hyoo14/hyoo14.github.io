@@ -6,8 +6,6 @@ categories: study
 ---
 
 
-{% highlight ruby %}
-
 
 
 
