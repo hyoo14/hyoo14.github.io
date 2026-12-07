@@ -16,7 +16,7 @@ categories: study
 {% highlight ruby %}
 
 
-December week1         
+December week2         
 *research(ai/bio/nlp-papers/lectrues/projects)       
 
 * active  
@@ -97,37 +97,7 @@ MAYBE FUTURE WORKS
 
 
 
-
-
-
-
-Tuesday, December 01, 2026   
-* research  
-o   
-
-
-Wednesday, December 02, 2026   
-* research  
-o   
-
-
-Thursday, December 03, 2026   
-* research  
-o   
-
-
-Friday, December 04, 2026   
-* research  
-o   
-
-
-
-Saturday, December 05, 2026   
-* research  
-o   
-
-
-Sunday, December 06, 2026   
+Monday, December 07, 2026   
 * research  
 o   
 
@@ -294,6 +264,177 @@ rna LM + protein LM도 있는데 각각의 임베딩을 다시 입력으로 받�
 ** 또 좀 다르지만 t-SNE 대체재 또는 보완재로 UMAP, NCVis, It-SNE, 그리고 PaCMAP(with Differential Expression of Genes Between Clusters), LocalMAP      
 ** interpretable neural networks..ProtoPNet? 이건 잘 모르겠군 도입하기가 ㅎㅎ  
 ** 연관해서 causual 연구들도 관련이 있을듯... 분야가 확실히 많더라   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{% highlight ruby %}
+
+
+December week1         
+*research(ai/bio/nlp-papers/lectrues/projects)       
+
+* active  
+        
+
+** 1. docu prep about defend    
+** 2. app  
+** 3. int(if needed?), git enhance?           
+
+
+** 4. dna robustness revision(tcb, 10-Jan-2027)       
+
+** 5. prop originated 3 biomm eval resubmit(?)      
+** 6. vmem resubmit(?)  
+** 7. crm-from ks, jh resubmit(?)  
+
+** 8. gssl review paper(?)        
+
+     
+
+
+* wait          
+
+** 1. new propose for HK group and others rebuttal (icl 12/16)  
+** 2. plan, dyna2, jev(na3 12/17)           
+      
+
+
+
+
+
+* closing?  
+** 1. dna aug ssl(nargb)     
+** 2. derma bias(aa)    
+** 1. arouasal(ea)  
+
+
+
+
+* prepare present  
+
+
+
+
+
+
+
+
+
+
+MAYBE FUTURE WORKS
+** Ideation(with conference?)-please keep the ideas...      
+* dif gen lm?(future..?)    
+** unlearning?  
+
+** LLM app for gene (wait?)   
+*** (check nucl with blast--->check real nicl whether sim or not)    (??description?)
+ 
+** Aug focus(B)  
+** deep hierarchy    
+(future pro+nu)  
+** generative benchmark  
+(gf+rm+dc--->nucl)  
+** using drug bank web or db(good for using)  
+
+
+## eng v/q/w first and..  ( reading/listening/speaking/writing(paper)   )  
+## math? code? (lecture/assignment/project)      
+
+
+
+{% endhighlight %}  
+<br/>
+
+
+  
+
+
+
+
+
+
+
+
+Tuesday, December 01, 2026   
+* research  
+o   
+
+
+Wednesday, December 02, 2026   
+* research  
+o   
+
+
+Thursday, December 03, 2026   
+* research  
+o   
+
+
+Friday, December 04, 2026   
+* research  
+o   
+
+
+
+Saturday, December 05, 2026   
+* research  
+o   
+
+
+Sunday, December 06, 2026   
+* research  
+o   
+
+
+
+  
+   
+
+* priority (todo)      
+
+** int and app(if needed)      
+** docu about thesis   
+
+
+** revision tcb robust    
+
+
+** vmem(resubmit)       
+** prop originated 3 biomm eval(resubmit)         
+
+
+
+
+
+*later  
+
+
+
+** little update ssl review paper(?)     
+
+
+* wait  
+
+
+** neurodegeneration agent (icl 12/16)         
+** rebut 3..(bio plan, jev, new dyna, na12/17)
+        
 
 
 
