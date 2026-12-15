@@ -104,6 +104,15 @@ Monday, December 14, 2026
 o       
    
 
+
+Tuesday, December 15, 2026   
+* research  
+o       
+   
+
+
+
+
 * priority (todo)      
 
 ** int and app(if needed)      
