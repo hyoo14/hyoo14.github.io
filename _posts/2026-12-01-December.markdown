@@ -121,6 +121,12 @@ Thursday, December 17, 2026
 o       
 
 
+Friday, December 18, 2026   
+* research  
+o       
+
+
+
 * priority (todo)      
 
 ** int and app(if needed)      
