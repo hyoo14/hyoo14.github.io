@@ -110,6 +110,10 @@ Tuesday, December 22, 2026
 o      
 
 
+Wednesday, December 23, 2026   
+* research  
+o      
+
 * priority (todo)      
 
 ** int and app(if needed)      
