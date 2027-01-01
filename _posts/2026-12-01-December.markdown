@@ -27,6 +27,7 @@ December week5
 
 
 ** 1. app(only prof?)     
+
 ** 2. int(if needed?), git enhance?           
 
 ** 3. jev(arr jan?)
@@ -120,6 +121,9 @@ o
 Thursday, December 31, 2026   
 * research  
 o       
+
+
+
 
 
 
